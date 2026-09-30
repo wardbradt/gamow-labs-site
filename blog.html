@@ -11,11 +11,11 @@
     <meta property="og:site_name" content="Gamow Labs">
     <meta property="og:url" content="https://gamowlabs.com/blog.html">
     <meta property="og:title" content="Blog | Gamow Labs">
-    <meta property="og:description" content="Notes from Gamow Labs on genomic interpretation, clinical AI, and living diagnoses.">
+    <meta property="og:description" content="Writing from Gamow Labs.">
     <meta property="og:image" content="https://gamowlabs.com/assets/gamow-logo-black.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Blog | Gamow Labs">
-    <meta name="twitter:description" content="Notes from Gamow Labs on genomic interpretation, clinical AI, and living diagnoses.">
+    <meta name="twitter:description" content="Writing from Gamow Labs.">
     <meta name="twitter:image" content="https://gamowlabs.com/assets/gamow-logo-black.png">
     <link rel="stylesheet" href="styles.css">
   </head>
@@ -27,63 +27,113 @@
           <a href="index.html">Home</a>
           <a href="careers.html">Careers</a>
           <a href="blog.html" aria-current="page">Blog</a>
+          <span class="nav-social">
+            <a href="https://x.com/gamowlabs" aria-label="Gamow Labs on X">X</a>
+            <a href="https://www.linkedin.com/company/gamow-labs" aria-label="Gamow Labs on LinkedIn">LinkedIn</a>
+          </span>
         </div>
       </nav>
     </header>
 
     <main>
-      <section class="page-hero">
+      <section class="section post-index">
         <div class="wrap">
-          <p class="eyebrow">Blog</p>
-          <h1>Notes from Gamow Labs.</h1>
-          <p class="lead">On genomic interpretation, clinical AI, and living diagnoses.</p>
-        </div>
-      </section>
+          <h1 class="visually-hidden">Blog</h1>
+          <!-- Each post needs a list link and a matching preview (data-preview = preview id), newest first. The same panel is on index.html; keep them in sync. -->
+          <div class="post-browser">
+            <nav class="post-browser-list" aria-label="Posts">
+              <a class="is-active" href="mts-how-ai-solved-a-rare-disease.html" data-preview="preview-mts">
+                <span class="post-browser-title">How AI Solved a Rare Disease A Top Lab Missed</span>
+                <span class="post-browser-meta"><time datetime="2026-09-09">Sep 9, 2026</time> · MTS podcast</span>
+              </a>
+              <a href="cohort-scale-variant-reanalysis-with-agentic-ai.html" data-preview="preview-reanalysis">
+                <span class="post-browser-title">Cohort-scale variant reanalysis with agentic AI: GEMINI and SouthSeq</span>
+                <span class="post-browser-meta"><time datetime="2026-08-27">Aug 27, 2026</time></span>
+              </a>
+              <a href="mva-hackathon-2026.html" data-preview="preview-mva">
+                <span class="post-browser-title">Gamow Labs&rsquo; submission to the Rare Disease, Real Kid: The MVA Hackathon 2026</span>
+                <span class="post-browser-meta"><time datetime="2026-08-26">Aug 26, 2026</time></span>
+              </a>
+              <a href="rarebench-0-1.html" data-preview="preview-rarebench">
+                <span class="post-browser-title">RareBench 0.1: Benchmarking agentic AI for rare disease diagnosis</span>
+                <span class="post-browser-meta"><time datetime="2026-08-17">Aug 17, 2026</time></span>
+              </a>
+              <a href="sota-genome-interpretation-with-agentic-ai.html" data-preview="preview-sota">
+                <span class="post-browser-title">SOTA genome interpretation with agentic AI: An interstitial lung disease case study</span>
+                <span class="post-browser-meta"><time datetime="2026-07-06">Jul 6, 2026</time></span>
+              </a>
+              <a href="vibe-coding-my-way-to-a-healthy-family.html" data-preview="preview-vibe-coding">
+                <span class="post-browser-title">Vibe coding my way to a healthy family: Introducing Gamow Labs</span>
+                <span class="post-browser-meta"><time datetime="2026-06-09">Jun 9, 2026</time></span>
+              </a>
+            </nav>
 
-      <section class="section">
-        <div class="wrap">
-          <div class="blog-grid">
-            <article class="post">
-              <span class="meta">August 27, 2026 &middot; Daniel McKinnon</span>
-              <h3><a class="profile-link" href="cohort-scale-variant-reanalysis-with-agentic-ai.html">Cohort-scale variant reanalysis with agentic AI: GEMINI and SouthSeq</a></h3>
-              <p>When a variant classification happens on someone&rsquo;s genome, it&rsquo;s a snapshot of what was knowable that day. Obviously with time, the evidence underneath it keeps moving.</p>
-            </article>
-            <article class="post">
-              <span class="meta">August 26, 2026 · Ben Reilly, Daniel McKinnon, Lynn Feng, Ward Bradt</span>
-              <h3><a class="profile-link" href="mva-hackathon-2026.html">Gamow Labs&rsquo; submission to the Rare Disease, Real Kid: The MVA Hackathon 2026</a></h3>
-              <p>Yesterday, HuggingFace &ndash; in collaboration with the MVA Society, SageBionetworks, BEACON, Anthropic, and Amazon Web Services (AWS) &ndash; announced a hackathon aimed at finding answers for a child living with Mosaic Variegated Aneuploidy (MVA).</p>
-            </article>
-            <article class="post">
-              <span class="meta">August 17, 2026 · Daniel McKinnon</span>
-              <h3><a class="profile-link" href="rarebench-0-1.html">RareBench 0.1: Benchmarking agentic AI for rare disease diagnosis</a></h3>
-              <p>About 30% of newborns with a suspected rare disease receive a diagnosis. We think that number should be much higher.</p>
-            </article>
-            <article class="post">
-              <span class="meta">July 6, 2026 · Daniel McKinnon</span>
-              <h3><a class="profile-link" href="sota-genome-interpretation-with-agentic-ai.html">SOTA genome interpretation with agentic AI: An interstitial lung disease case study</a></h3>
-              <p>Over the past few years, overwhelming evidence has emerged that expanding access to whole genome sequencing improves clinical and economic outcomes in the NICU, a setting highly enriched for genetic disease.</p>
-            </article>
-            <article class="post">
-              <span class="meta">June 9, 2026 · Daniel McKinnon</span>
-              <h3><a class="profile-link" href="vibe-coding-my-way-to-a-healthy-family.html">Vibe coding my way to a healthy family: Introducing Gamow Labs</a></h3>
-              <p>On September 23rd, 2021, my first son Owen was born. Clearly inheriting his mom’s type-A personality, he arrived on his due date at a chunky 8.75 lbs. We were over the moon.</p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section newsletter-section">
-        <div class="wrap">
-          <div class="newsletter-card">
-            <h2>Subscribe to our newsletter</h2>
-            <p class="lead">Stay in the loop with the latest from Gamow Labs.</p>
-            <form class="newsletter-form" id="newsletter-form">
-              <div class="newsletter-fields">
-                <input type="email" name="email" placeholder="Enter your email" aria-label="Email address" required>
-                <button type="submit" class="button newsletter-submit">Subscribe</button>
+            <article class="post-preview" id="preview-mts">
+              <h2><a href="mts-how-ai-solved-a-rare-disease.html">How AI Solved a Rare Disease A Top Lab Missed</a></h2>
+              <p class="post-preview-byline">Daniel McKinnon on MTS</p>
+              <p class="post-preview-meta">
+                <time datetime="2026-09-09">September 9, 2026</time>
+                <span>27 min</span>
+              </p>
+              <div class="video-embed">
+                <a class="video-embed-link" href="https://www.youtube.com/watch?v=oESCgs81L1I" data-youtube-id="oESCgs81L1I" data-title="How AI Solved a Rare Disease A Top Lab Missed" aria-label="Play How AI Solved a Rare Disease A Top Lab Missed">
+                  <img src="https://i.ytimg.com/vi/oESCgs81L1I/maxresdefault.jpg" alt="" loading="lazy">
+                  <span class="video-embed-play" aria-hidden="true"></span>
+                </a>
               </div>
-              <p class="newsletter-disclaimer">By clicking subscribe I agree to receive news and updates from Gamow Labs.</p>
-            </form>
+              <p>Daniel McKinnon joins MTS to discuss how AI agents analyze rare genetic diseases, why frontier models outperform traditional workflows, and how lab automation solves unknown variants.</p>
+              <p class="listen-links">Listen on <a href="https://open.spotify.com/episode/3sNMkjJl2FqxqPKijAGtpX">Spotify</a>, <a href="https://podcasts.apple.com/us/podcast/how-ai-solved-a-rare-disease-a-top-lab-missed-daniel-mckinnon/id1891088763?i=1000788784737">Apple Podcasts</a>, or <a href="https://www.youtube.com/watch?v=oESCgs81L1I">YouTube</a>.</p>
+            </article>
+
+            <article class="post-preview" id="preview-reanalysis" hidden>
+              <h2><a href="cohort-scale-variant-reanalysis-with-agentic-ai.html">Cohort-scale variant reanalysis with agentic AI: GEMINI and SouthSeq</a></h2>
+              <p class="post-preview-byline">Daniel McKinnon</p>
+              <p class="post-preview-meta"><time datetime="2026-08-27">August 27, 2026</time></p>
+              <p>When a variant classification happens on someone&rsquo;s genome, it&rsquo;s a snapshot of what was knowable that day. Obviously with time, the evidence underneath it keeps moving.</p>
+              <p>For GEMINI, we found agreement with both laboratories on all 18 variants where they concurred. On the 12 where they did not, George matched one lab&rsquo;s call 11 times (six with one, five with the other), and landed between them once.</p>
+              <p>For SouthSeq, we found 19 upgrades, including several VUS &rarr; Pathogenic reclassifications. We also found pathogenic findings that should be downgraded, a VUS that became likely benign, and surprisingly numerous places where the original evidence was either unavailable, inconsistently applied, or did not support the stated classification.</p>
+              <a class="profile-link" href="cohort-scale-variant-reanalysis-with-agentic-ai.html">Read the post</a>
+            </article>
+
+            <article class="post-preview" id="preview-mva" hidden>
+              <h2><a href="mva-hackathon-2026.html">Gamow Labs&rsquo; submission to the Rare Disease, Real Kid: The MVA Hackathon 2026</a></h2>
+              <p class="post-preview-byline">Ben Reilly, Daniel McKinnon, Lynn Feng, Ward Bradt</p>
+              <p class="post-preview-meta"><time datetime="2026-08-26">August 26, 2026</time></p>
+              <p>Yesterday, HuggingFace &ndash; in collaboration with the MVA Society, SageBionetworks, BEACON, Anthropic, and Amazon Web Services (AWS) &ndash; announced a hackathon aimed at finding answers for a child living with Mosaic Variegated Aneuploidy (MVA). This ultra-rare genetic condition affects fewer than 50 people worldwide.</p>
+              <p>Within an hour of downloading the contest files, we had submitted the first correct submission on the leaderboard. We achieved a perfect score, exactly detecting the compound heterozygous pathogenic variants in the <em>BUB1B</em> gene.</p>
+              <a class="profile-link" href="mva-hackathon-2026.html">Read the post</a>
+            </article>
+
+            <article class="post-preview" id="preview-rarebench" hidden>
+              <h2><a href="rarebench-0-1.html">RareBench 0.1: Benchmarking agentic AI for rare disease diagnosis</a></h2>
+              <p class="post-preview-byline">Daniel McKinnon</p>
+              <p class="post-preview-meta"><time datetime="2026-08-17">August 17, 2026</time></p>
+              <p>About 30% of newborns with a suspected rare disease receive a diagnosis. We think that number should be much higher.</p>
+              <p>When you&rsquo;re working with AI, progress depends on having a strong metric to optimize against. There needs to be a standardized way to measure whether your model or harness is actually getting better.</p>
+              <p>That&rsquo;s why we are building RareBench. As it exists today, it&rsquo;s a 122-case benchmark for rare genetic disease diagnosis.</p>
+              <a class="profile-link" href="rarebench-0-1.html">Read the post</a>
+            </article>
+
+            <article class="post-preview" id="preview-sota" hidden>
+              <h2><a href="sota-genome-interpretation-with-agentic-ai.html">SOTA genome interpretation with agentic AI: An interstitial lung disease case study</a></h2>
+              <p class="post-preview-byline">Daniel McKinnon</p>
+              <p class="post-preview-meta"><time datetime="2026-07-06">July 6, 2026</time></p>
+              <p>Through a blinded collaboration with Pawel Stankiewicz at Baylor College of Medicine, we accessed the raw reads (FASTQ files) of 46 individuals, who were either infants lost to interstitial lung disease or their healthy family members. In all cases, the initial molecular diagnosis was missed by the first-line clinical genomics lab.</p>
+              <p>Dr. Stankiewicz&rsquo;s lab subsequently solved 19/26, leaving 7 as mysteries. Gamow Labs&rsquo; George-0.1 matched the performance of Dr. Stankiewicz&rsquo;s lab, reproducing the molecular diagnosis of all 19 cases while contributing 2 additional solutions.</p>
+              <a class="profile-link" href="sota-genome-interpretation-with-agentic-ai.html">Read the post</a>
+            </article>
+
+            <article class="post-preview" id="preview-vibe-coding" hidden>
+              <h2><a href="vibe-coding-my-way-to-a-healthy-family.html">Vibe coding my way to a healthy family: Introducing Gamow Labs</a></h2>
+              <p class="post-preview-byline">Daniel McKinnon</p>
+              <p class="post-preview-meta">
+                <time datetime="2026-06-09">June 9, 2026</time>
+                <span>Originally posted on ddmckinnon.com</span>
+              </p>
+              <p>On September 23rd, 2021, my first son Owen was born. Clearly inheriting his mom&rsquo;s type-A personality, he arrived on his due date at a chunky 8.75 lbs. We were over the moon.</p>
+              <p>Until we weren&rsquo;t. At a few hours old, we noticed cute snoring. The nurses noticed nostril flaring. He was having trouble breathing.</p>
+              <a class="profile-link" href="vibe-coding-my-way-to-a-healthy-family.html">Read the post</a>
+            </article>
           </div>
         </div>
       </section>
@@ -92,46 +142,22 @@
 
     <footer class="site-footer">
       <div class="footer-inner">
-        <img src="assets/gamow-wordmark.jpeg" alt="Gamow Labs">
-        <span>The interpretation layer for genomic medicine.</span>
+        <div class="footer-brand">
+          <img src="assets/gamow-wordmark.jpeg" alt="Gamow Labs">
+          <span>The interpretation layer for genomic medicine.</span>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <div class="newsletter-field">
+            <input type="email" name="email" placeholder="Your email" aria-label="Email address" required>
+            <button type="submit">Subscribe</button>
+          </div>
+          <p class="newsletter-disclaimer">By clicking subscribe I agree to receive news and updates from Gamow Labs.</p>
+        </form>
       </div>
     </footer>
 
-    <script>
-      // Backend is a Google Apps Script Web App that adds the submitter to the
-      // newsletter@gamowlabs.com Google Group. See scripts/newsletter-apps-script.js.
-      var NEWSLETTER_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwSSgEF_1f9vw7zSzciooKg8dA9-jIE9JEK137cUHK9gDk3S1J4rFZAbk4D3sBIF5inLQ/exec';
-
-      (function () {
-        var form = document.getElementById('newsletter-form');
-        if (!form) return;
-
-        form.addEventListener('submit', function (event) {
-          event.preventDefault();
-
-          if (NEWSLETTER_ENDPOINT.indexOf('PASTE_') === 0) {
-            alert('Newsletter signup is not wired up yet.');
-            return;
-          }
-
-          var email = form.email.value;
-
-          // mode: 'no-cors' means the response is opaque either way — awaiting it
-          // buys no real confirmation, just a wait. Update the UI immediately and
-          // let the request finish in the background.
-          fetch(NEWSLETTER_ENDPOINT, {
-            method: 'POST',
-            mode: 'no-cors',
-            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-            body: 'email=' + encodeURIComponent(email)
-          }).catch(function () {
-            // Genuine send failure (offline, blocked, etc). Nothing to roll back
-            // to since the success message is already showing — safe to ignore.
-          });
-
-          form.innerHTML = '<p class="newsletter-success">Thanks — you’re on the list.</p>';
-        });
-      })();
-    </script>
+    <script src="video-embed.js"></script>
+    <script src="post-browser.js"></script>
+    <script src="newsletter.js"></script>
   </body>
 </html>

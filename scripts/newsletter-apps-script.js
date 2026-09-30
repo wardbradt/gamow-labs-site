@@ -25,7 +25,7 @@
 //      that does instead.
 //   5. Deploy -> New deployment -> type "Web app".
 //      Execute as: Me. Who has access: Anyone.
-//   6. Copy the resulting /exec URL into NEWSLETTER_ENDPOINT in blog.html.
+//   6. Copy the resulting /exec URL into NEWSLETTER_ENDPOINT in newsletter.js.
 //
 // Note: depending on the group's settings, Google may send new members a welcome
 // email automatically. Check newsletter@gamowlabs.com's settings in the Admin

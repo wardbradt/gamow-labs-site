@@ -11,11 +11,11 @@
     <meta property="og:site_name" content="Gamow Labs">
     <meta property="og:url" content="https://gamowlabs.com/careers.html">
     <meta property="og:title" content="Careers | Gamow Labs">
-    <meta property="og:description" content="Work on the bottleneck between sequencing and answers. Gamow Labs is hiring Members of Technical Staff across AI systems, genomics, and clinical product.">
+    <meta property="og:description" content="Gamow Labs is hiring Members of Technical Staff across AI systems, genomics, and clinical product.">
     <meta property="og:image" content="https://gamowlabs.com/assets/gamow-logo-black.png">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Careers | Gamow Labs">
-    <meta name="twitter:description" content="Work on the bottleneck between sequencing and answers. Gamow Labs is hiring Members of Technical Staff across AI systems, genomics, and clinical product.">
+    <meta name="twitter:description" content="Gamow Labs is hiring Members of Technical Staff across AI systems, genomics, and clinical product.">
     <meta name="twitter:image" content="https://gamowlabs.com/assets/gamow-logo-black.png">
     <link rel="stylesheet" href="styles.css">
   </head>
@@ -27,20 +27,18 @@
           <a href="index.html">Home</a>
           <a href="careers.html" aria-current="page">Careers</a>
           <a href="blog.html">Blog</a>
+          <span class="nav-social">
+            <a href="https://x.com/gamowlabs" aria-label="Gamow Labs on X">X</a>
+            <a href="https://www.linkedin.com/company/gamow-labs" aria-label="Gamow Labs on LinkedIn">LinkedIn</a>
+          </span>
         </div>
       </nav>
     </header>
 
     <main>
-      <section class="page-hero">
-        <div class="wrap">
-          <p class="eyebrow">Careers</p>
-          <h1>Work on the bottleneck between sequencing and answers.</h1>
-        </div>
-      </section>
-
       <section class="section">
         <div class="wrap">
+          <h1 class="visually-hidden">Careers</h1>
           <h2>About Gamow Labs</h2>
           <p class="lead">At Gamow Labs, we are working on a platform capable of bridging the gap between raw genomic data and medical results. Our agentic system finds the genetic cause of rare neonatal disorders that conventional gene-panel pipelines frequently miss.</p>
           <p class="lead">Gamow Labs is looking for AGI-pilled builders who care about building the future of AI for biology and helping families who cannot wait years for interpretation capacity to catch up.</p>
@@ -81,15 +79,29 @@
       <section class="section">
         <div class="wrap">
           <p class="lead">If your background sits at the intersection of AI, genomics, computational biology, and systems engineering, email us at <a href="mailto:careers@gamowlabs.com?subject=Member%20of%20Technical%20Staff%20application">careers@gamowlabs.com</a> with a note about the hardest relevant thing you have built.</p>
+          <p class="inline-actions">
+            <a class="profile-link" href="vibe-coding-my-way-to-a-healthy-family.html">Read why we started Gamow Labs</a>
+          </p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="footer-inner">
-        <img src="assets/gamow-wordmark.jpeg" alt="Gamow Labs">
-        <span>The interpretation layer for genomic medicine.</span>
+        <div class="footer-brand">
+          <img src="assets/gamow-wordmark.jpeg" alt="Gamow Labs">
+          <span>The interpretation layer for genomic medicine.</span>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <div class="newsletter-field">
+            <input type="email" name="email" placeholder="Your email" aria-label="Email address" required>
+            <button type="submit">Subscribe</button>
+          </div>
+          <p class="newsletter-disclaimer">By clicking subscribe I agree to receive news and updates from Gamow Labs.</p>
+        </form>
       </div>
     </footer>
+
+    <script src="newsletter.js"></script>
   </body>
 </html>

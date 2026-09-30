@@ -28,6 +28,10 @@
           <a href="index.html">Home</a>
           <a href="careers.html">Careers</a>
           <a href="blog.html" aria-current="page">Blog</a>
+          <span class="nav-social">
+            <a href="https://x.com/gamowlabs" aria-label="Gamow Labs on X">X</a>
+            <a href="https://www.linkedin.com/company/gamow-labs" aria-label="Gamow Labs on LinkedIn">LinkedIn</a>
+          </span>
         </div>
       </nav>
     </header>
@@ -92,9 +96,20 @@
 
     <footer class="site-footer">
       <div class="footer-inner">
-        <img src="assets/gamow-wordmark.jpeg" alt="Gamow Labs">
-        <span>The interpretation layer for genomic medicine.</span>
+        <div class="footer-brand">
+          <img src="assets/gamow-wordmark.jpeg" alt="Gamow Labs">
+          <span>The interpretation layer for genomic medicine.</span>
+        </div>
+        <form class="newsletter-form" id="newsletter-form">
+          <div class="newsletter-field">
+            <input type="email" name="email" placeholder="Your email" aria-label="Email address" required>
+            <button type="submit">Subscribe</button>
+          </div>
+          <p class="newsletter-disclaimer">By clicking subscribe I agree to receive news and updates from Gamow Labs.</p>
+        </form>
       </div>
     </footer>
+
+    <script src="newsletter.js"></script>
   </body>
 </html>
